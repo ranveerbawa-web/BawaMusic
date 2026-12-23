@@ -93,14 +93,6 @@ An independently branded Android fork of [LastWave Native](https://github.com/Cl
 
 ## Getting Started
 
-### Installation
-
-| Channel | Source | Compatibility |
-|:---|:---|:---|
-| **Stable Release** | [GitHub Releases](https://github.com/Clash-Projects/LastWave-native/releases) | Recommended for all users • Android 7.0+ (API 24+) |
-| **Nightly Builds** | [GitHub Actions](https://github.com/Clash-Projects/LastWave-native/actions) | Latest automated builds with bleeding-edge features |
-| **Desktop App** | [LastWave-Desktop](https://github.com/Clash-Projects/LastWave-Desktop) | Official desktop client for Windows, macOS & Linux |
-
 ### Quick Setup
 
 1. Install the APK on your Android device.
@@ -160,18 +152,6 @@ BAWA MUSIC builds on LastWave Native and these open-source projects:
 - **[LRCLIB](https://lrclib.net/)** — Real-time millisecond-synchronized lyrics database
 
 [Here are many more who helped us a lot, thankuuuuuuuuu >3333](docs/credits.md)
-
----
-
-## Contributors
-
-The upstream LastWave Native project was made possible by its contributors. BAWA MUSIC retains the original attribution.
-
-<p align="center">
-  <a href="https://github.com/Clash-Projects/LastWave-Native/graphs/contributors">
-    <img src="https://contrib.rocks/image?repo=Clash-Projects/LastWave-Native" alt="Contributors" />
-  </a>
-</p>
 
 ---
 

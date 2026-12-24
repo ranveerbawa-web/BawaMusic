@@ -539,7 +539,7 @@ internal fun AboutCard(
             }
             Spacer(Modifier.height(14.dp))
             Text(
-                "Modified fork of LastWave Native. Original project by Clash-Projects; GPL-3.0 licensed.",
+                "Modified fork of BAWA MUSIC Native. Original project by Clash-Projects; GPL-3.0 licensed.",
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                 textAlign = TextAlign.Center,
@@ -549,7 +549,7 @@ internal fun AboutCard(
                 shape = ExpressivePillShape,
                 color = MaterialTheme.colorScheme.secondaryContainer,
                 onClick = {
-                    val intent = Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/Clash-Projects/LastWave-native"))
+                    val intent = Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/ranveerbawa-web/BawaMusic"))
                     if (!startActivitySafely(context, intent)) {
                         android.widget.Toast.makeText(context, context.getString(R.string.toast_no_browser_plain), android.widget.Toast.LENGTH_SHORT).show()
                     }

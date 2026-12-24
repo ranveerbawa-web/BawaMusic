@@ -2924,9 +2924,9 @@ fun SettingsScreen(
                                 iconContainer = MaterialTheme.colorScheme.secondaryContainer,
                                 iconTint = MaterialTheme.colorScheme.onSecondaryContainer,
                                 title = "Original project source",
-                                subtitle = "github.com/Clash-Projects/LastWave-native",
+                                subtitle = "github.com/ranveerbawa-web/BawaMusic",
                                 onClick = {
-                                    val intent = Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/Clash-Projects/LastWave-native"))
+                                    val intent = Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/ranveerbawa-web/BawaMusic"))
                                     if (!startActivitySafely(context, intent)) {
                                         viewModel.showToast(context.getString(R.string.toast_no_browser_plain))
                                     }

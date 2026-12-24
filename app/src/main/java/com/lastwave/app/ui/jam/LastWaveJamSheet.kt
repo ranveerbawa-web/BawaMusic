@@ -169,16 +169,16 @@ fun LastWaveJamSheet(
                         contentAlignment = Alignment.Center,
                     ) {
                         Icon(
-                            painter = painterResource(id = R.drawable.ic_lastwave_logo_mono),
+                            painter = painterResource(id = R.drawable.bawa_music_brand),
                             contentDescription = null,
-                            tint = DarkTeal,
+                            tint = androidx.compose.ui.graphics.Color.Unspecified,
                             modifier = Modifier.size(18.dp),
                         )
                     }
                     Column {
                         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                             Text(
-                                text = "LastWave Jam",
+                                text = "BAWA MUSIC Jam",
                                 style = MaterialTheme.typography.titleMedium,
                                 fontWeight = FontWeight.Bold,
                             )

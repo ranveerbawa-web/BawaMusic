@@ -21,7 +21,7 @@ enum class AppIcon(
         titleRes = R.string.app_icon_default,
         subtitleRes = R.string.app_icon_default_sub,
         componentName = "com.lastwave.app.MainActivity",
-        logoRes = R.drawable.ic_launcher_logo,
+        logoRes = R.drawable.bawa_music_brand,
         backgroundRes = R.color.ic_launcher_background,
         foregroundRes = R.color.splash_logo_foreground,
         splashThemeRes = R.style.Theme_LastWave_Splash,

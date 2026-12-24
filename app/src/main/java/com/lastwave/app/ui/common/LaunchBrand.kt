@@ -34,6 +34,7 @@ import androidx.compose.ui.draw.drawWithCache
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Rect
 import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.ColorFilter
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.layer.drawLayer
@@ -73,9 +74,9 @@ internal fun launchBrandVisible(): Boolean = LocalLaunchBrand.current?.visible?.
 @Composable
 private fun LastWaveLogo(modifier: Modifier = Modifier) {
     Icon(
-        painter = painterResource(R.drawable.ic_launcher_logo),
+        painter = painterResource(R.drawable.bawa_music_brand),
         contentDescription = null,
-        tint = MaterialTheme.colorScheme.onSurface,
+        tint = Color.Unspecified,
         modifier = modifier,
     )
 }

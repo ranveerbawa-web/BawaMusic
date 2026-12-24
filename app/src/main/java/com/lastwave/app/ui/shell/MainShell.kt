@@ -727,9 +727,8 @@ fun MainShell(
                                 contentAlignment = Alignment.Center,
                             ) {
                                 androidx.compose.foundation.Image(
-                                    painter = androidx.compose.ui.res.painterResource(R.drawable.ic_lastwave_logo_mono),
+                                    painter = androidx.compose.ui.res.painterResource(R.drawable.bawa_music_brand),
                                     contentDescription = null,
-                                    colorFilter = androidx.compose.ui.graphics.ColorFilter.tint(Color(0xFF67E8F9)),
                                     modifier = Modifier.size(20.dp),
                                 )
                             }
